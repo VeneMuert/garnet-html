@@ -1,0 +1,57 @@
+body,
+html {
+    font-family: "Montserrat", sans-serif;
+    color: #460202;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    background: url(freepik__upload__43704.jpeg) center center;
+    background-size: cover;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    /* Alinea arriba */
+    align-items: center;
+    padding-bottom: 40px;   
+    /* Espacio superior */
+}
+
+.oso img {
+    width: 100%;
+    min-width: 500px;
+    max-width: 700px;
+    height: auto;    
+    margin-top: -30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(70, 2, 2, 0.15);
+}
+
+.content {
+    text-align: center;
+    padding: 20px 30px;
+    background-color: bisque;
+    border-radius: 10px;
+    margin-top: -100px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding-top: 16px;
+    }
+
+    .content {
+        padding: 12px 8px;
+        font-size: 1rem;
+    }
+
+    .oso img {
+        min-width: 100%;
+        max-width: 100%;
+        margin-bottom: 12px;
+    }
+}
